@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La noche de Reyes, lista en 10 minutos — Kit para mamás en México</title>
+<meta name="description" content="Carta a los Reyes Magos, sobre, respuesta de los Reyes y certificado — todo para imprimir en casa, esta noche. Melchor, Gaspar y Baltasar. 5 de enero de 2027.">
+<style>
+:root{--navy:#0b1e3a;--navy2:#12294d;--gold:#c9a227;--gold2:#e8c766;--cream:#fdf6e3;--paper:#fffaf0;--red:#a63a2e;--ink:#1e2a3a;--muted:#5a6472}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+img{max-width:100%;display:block;border-radius:16px}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.bar{background:var(--red);color:#fff;text-align:center;padding:10px 14px;font-weight:700;font-size:14px}
+.bar span{color:#ffe9a8}
+.count{font-variant-numeric:tabular-nums}
+.hero{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding:44px 0 36px;text-align:center}
+.hero h1{font-size:34px;line-height:1.12;font-weight:800;margin:14px 0 12px}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero p.sub{font-size:18px;color:#dbe4f0;max-width:560px;margin:0 auto 20px}
+.pill{display:inline-block;background:rgba(201,162,39,.18);border:1px solid var(--gold);color:var(--gold2);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.btn{display:inline-block;background:var(--gold);color:#231a00;font-weight:800;font-size:18px;padding:16px 28px;border-radius:14px;text-decoration:none;margin:10px 0;box-shadow:0 6px 0 #8a6d12}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #8a6d12}
+.btn.ghost{background:#fff;color:var(--navy);box-shadow:0 6px 0 #cbd5e1}
+.small{font-size:13px;color:#b9c4d6}
+.hero img{margin:22px auto 0;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+section{padding:40px 0}
+h2{font-size:26px;line-height:1.2;margin-bottom:14px;text-align:center}
+h2 span{color:var(--red)}
+.lead{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 22px;font-size:17px}
+.card{background:var(--paper);border:1px solid #eadfc2;border-radius:18px;padding:22px;margin:14px 0}
+.q{font-size:18px;font-weight:700;margin:12px 0;padding-left:14px;border-left:4px solid var(--gold)}
+.steps{display:grid;gap:12px;margin-top:18px}
+.step{background:var(--paper);border:1px solid #eadfc2;border-radius:16px;padding:18px}
+.step b.num{display:inline-block;background:var(--navy);color:var(--gold2);width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;margin-bottom:8px}
+ul.check{list-style:none}
+ul.check li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed #e5d9b8}
+ul.check li:last-child{border-bottom:0}
+ul.check li:before{content:"★";position:absolute;left:4px;color:var(--gold);font-size:18px}
+.bonus{background:var(--navy);color:#fff;border-radius:18px;padding:22px;margin:14px 0}
+.bonus h3{color:var(--gold2);margin-bottom:6px}
+.plans{display:grid;gap:16px;margin-top:18px}
+.plan{background:#fff;border:2px solid #d9c98f;border-radius:20px;padding:24px;text-align:center}
+.plan.best{border-color:var(--gold);box-shadow:0 12px 30px rgba(201,162,39,.25);position:relative}
+.plan.best:before{content:"EL MÁS ELEGIDO";position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#231a00;font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px}
+.price{font-size:44px;font-weight:800;margin:8px 0}
+.price small{font-size:16px;font-weight:600;color:var(--muted)}
+.pay{font-size:14px;color:var(--muted);margin-top:10px}
+.testi{background:#f3ead0;border:2px dashed #c9a227;border-radius:18px;padding:22px;text-align:center;color:var(--muted)}
+.guarantee{text-align:center}
+.guarantee .n{display:inline-block;background:var(--gold);color:#231a00;font-weight:800;width:30px;height:30px;line-height:30px;border-radius:50%;margin-right:8px}
+details{background:#fff;border:1px solid #e5d9b8;border-radius:14px;padding:16px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin-top:8px;color:var(--muted)}
+.cta{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:48px 0}
+.cta h2{color:#fff}
+.cta p{color:#dbe4f0;margin-bottom:16px}
+footer{background:#081426;color:#8ea0b8;text-align:center;padding:22px;font-size:13px}
+@media(min-width:640px){.hero h1{font-size:44px}.plans{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<div class="bar">⭐ Solo faltan <span class="count" id="countdown">—</span> para la noche de Reyes · Imprime hoy, úsalo esta noche</div>
+
+<!-- BLOCO 1 — HERO / VENDA IMEDIATA -->
+<header class="hero">
+  <div class="wrap">
+    <span class="pill">MÉXICO · 5 DE ENERO DE 2027 · PARA MAMÁS</span>
+    <h1>La noche de Reyes, <em>lista en 10 minutos</em></h1>
+    <p class="sub">Carta, sobre, respuesta de los Reyes y certificado — todo para imprimir en casa, esta noche. Melchor, Gaspar y Baltasar ya vienen en camino.</p>
+    <a class="btn" href="#oferta">QUIERO EL KIT PARA LA NOCHE DEL 5 DE ENERO ↓</a>
+    <p class="small">Descarga inmediata en PDF · Tamaño carta · Imprime cuantas veces quieras, para todos tus hijos</p>
+    <img src="images/kit.webp" alt="Kit de la carta a los Reyes Magos: carta, sobre, respuesta y certificado">
+  </div>
+</header>
+
+<!-- BLOCO 2 — PERGUNTAS DE DOR -->
+<section>
+  <div class="wrap">
+    <h2>¿Ya es diciembre y <span>todavía no tienes la carta lista?</span></h2>
+    <div class="card">
+      <p class="q">¿Tu hijo ya te preguntó si los Reyes de verdad van a venir?</p>
+      <p class="q">¿Vas a improvisar con una hoja cualquiera, otra vez?</p>
+      <p class="q">¿Tienes la carta, pero te falta la respuesta, el sobre y el certificado?</p>
+      <p class="q">¿La noche del 5 de enero llega y tú todavía no tienes nada preparado?</p>
+    </div>
+    <p class="lead">No es falta de amor. Es falta de tiempo — y diciembre no perdona. Este kit existe para que la noche de Reyes no dependa de improvisar.</p>
+  </div>
+</section>
+
+<!-- BLOCO 3 — ESPIE POR DENTRO -->
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Mira el material <span>por dentro</span></h2>
+    <p class="lead">La carta real que tu hijo va a escribir — y la respuesta que va a encontrar en la mañana.</p>
+    <img src="images/carta.webp" alt="Carta a los Reyes Magos para imprimir, con campos para nombre, edad y 3 deseos">
+    <ul class="check" style="margin-top:18px">
+      <li><b>Carta para escribir</b> — nombre, edad, cómo se portó este año y 3 deseos, uno por Rey.</li>
+      <li><b>Carta para dibujar</b> — para quien todavía no escribe: dibuja sus 3 deseos.</li>
+      <li><b>PDF · Acceso inmediato · 7 días de garantía</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- BLOCO 4 — RITUAL EM 3 PASSOS (MECANISMO) -->
+<section>
+  <div class="wrap">
+    <h2>El ritual completo, <span>en 3 pasos</span></h2>
+    <p class="lead">No es solo una carta bonita. Es la noche entera, en orden.</p>
+    <img src="images/noche.webp" alt="Noche del 5 de enero en casa: zapatos con la carta, agua y pasto para los camellos junto al árbol">
+    <div class="steps">
+      <div class="step"><b class="num">1</b><h3>Escribe la carta</h3><p>Tu hijo escribe — o dibuja — sus 3 deseos. La carta va en el sobre, junto a los zapatos.</p></div>
+      <div class="step"><b class="num">2</b><h3>La noche del 5 de enero</h3><p>Dejen los zapatos junto al árbol o al nacimiento, con agua y pasto para los camellos.</p></div>
+      <div class="step"><b class="num">3</b><h3>La mañana del 6 de enero</h3><p>Los regalos están junto a los zapatos. En el lugar de la carta, la respuesta de los Reyes — y el certificado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 5 — O QUE MUDA -->
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>¿Qué cambia <span>la mañana del 6 de enero?</span></h2>
+    <img src="images/manana.webp" alt="Mañana del 6 de enero: rosca de Reyes partida en familia, con chocolate caliente">
+    <ul class="check">
+      <li><b>Sin improviso</b> — todo está listo antes de que empiece la noche.</li>
+      <li><b>La foto que queda</b> — tu hijo encontrando la respuesta y el certificado junto a sus zapatos.</li>
+      <li><b>La memoria que él va a recordar</b> — la rosca partida en familia, con chocolate caliente, y el Niño Jesús escondido dentro.</li>
+      <li><b>Para todos tus hijos</b> — imprime cuantas veces quieras, en tamaño carta o A4, a color o en blanco y negro.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- BLOCO 6 — A RESPOSTA DOS REYES -->
+<section>
+  <div class="wrap">
+    <h2>La respuesta de los Reyes <span>es lo que hace la magia</span></h2>
+    <p class="lead">Cualquiera puede imprimir una carta gratis. Lo que tu hijo va a encontrar en la mañana — la respuesta en el lugar de su carta, junto con el certificado — es la prueba de que los Reyes pasaron por su casa.</p>
+    <div class="card">
+      <p><b>Por eso la respuesta es el corazón del kit.</b> No es un extra al final de la lista: es la pieza que transforma una hoja de papel en la mañana del 6 de enero.</p>
+      <p style="margin-top:10px">El kit incluye también las huellas de camello — para marcar con harina en el piso — y una guía de 1 página para dejar la respuesta sin que se note que fuiste tú.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 7 — TUDO O QUE VOCÊ RECEBE -->
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Todo lo que vas a recibir</h2>
+    <ul class="check">
+      <li><b>Carta a los Reyes Magos</b> — versión para escribir y versión para dibujar.</li>
+      <li><b>Sobre / envelope</b> — "Para: Los Reyes Magos", con espacio para el nombre.</li>
+      <li><b>Respuesta de los Reyes</b> — la carta de vuelta, con el nombre de tu hijo.</li>
+      <li><b>Certificado de buen comportamiento</b> — el diploma de los Reyes.</li>
+      <li><b>Guía de la noche del 5 de enero (1 página)</b> — el paso a paso del ritual.</li>
+      <li><b>Huellas de camello</b> — la prueba de que pasaron por ahí.</li>
+    </ul>
+    <p class="lead" style="margin-top:16px">Imprime en casa, en tamaño carta. Descarga inmediata — sin esperar el correo.</p>
+  </div>
+</section>
+
+<!-- BLOCO 8 — BÔNUS (KIT COMPLETO) -->
+<section>
+  <div class="wrap">
+    <h2>Y eso no es todo <span>— en el Kit Completo</span></h2>
+    <div class="bonus"><h3>👑 BONO 1 — Corona de Reyes para recortar</h3><p>Tu hijo la usa en la noche del 5 de enero.</p></div>
+    <div class="bonus"><h3>📝 BONO 2 — Lista de deseos</h3><p>Para que tú organices los regalos: qué pedir a cada Rey, con presupuesto.</p></div>
+    <div class="bonus"><h3>🎲 BONO 3 — Actividades para la espera</h3><p>Colorear (Reyes, camellos, estrella, rosca), bingo, memory y sopa de letras.</p></div>
+    <div class="bonus"><h3>🖨️ BONO 4 — Versión en blanco y negro + A4</h3><p>Todas las piezas en blanco y negro para ahorrar tinta, y en tamaño A4 además de carta.</p></div>
+    <p class="lead">El Kit Esencial ($149 MXN) no incluye estos bonos. El Kit Completo ($199 MXN) incluye todos.</p>
+  </div>
+</section>
+
+<!-- BLOCO 9 — OFERTA -->
+<section id="oferta" style="background:#fff">
+  <div class="wrap">
+    <h2>Elige tu kit</h2>
+    <p class="lead">Pago único. Descarga inmediata. Imprime hoy, úsalo esta noche.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>KIT ESENCIAL</h3>
+        <p class="price">$149 <small>MXN</small></p>
+        <p>Pago único</p>
+        <ul class="check" style="text-align:left">
+          <li>Carta (escribir + dibujar)</li>
+          <li>Sobre / envelope</li>
+          <li>Respuesta de los Reyes</li>
+          <li>Certificado de buen comportamiento</li>
+          <li>Guía de la noche del 5 de enero</li>
+          <li>Huellas de camello</li>
+        </ul>
+        <!-- TROCAR: link do checkout Cakto — Kit Esencial -->
+        <a class="btn ghost" href="#">QUIERO EL ESENCIAL — $149 MXN</a>
+      </div>
+      <div class="plan best">
+        <h3>KIT COMPLETO</h3>
+        <p class="price">$199 <small>MXN</small></p>
+        <p>Pago único</p>
+        <ul class="check" style="text-align:left">
+          <li>Todo lo del Kit Esencial</li>
+          <li>👑 Corona de Reyes para recortar</li>
+          <li>📝 Lista de deseos</li>
+          <li>🎲 Actividades para la espera</li>
+          <li>🖨️ Versión en blanco y negro + A4</li>
+        </ul>
+        <!-- TROCAR: link do checkout Cakto — Kit Completo -->
+        <a class="btn" href="#">QUIERO EL COMPLETO — $199 MXN</a>
+        <p class="pay">Pago con tarjeta, OXXO, SPEI, Mercado Pago, PayPal o Apple Pay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 10 — DEPOIMENTOS (PLACEHOLDER — NÃO INVENTAR) -->
+<section>
+  <div class="wrap">
+    <h2>Lo que dicen las mamás</h2>
+    <div class="testi">
+      <p><b>Espacio reservado para testimonios reales.</b></p>
+      <p style="margin-top:8px">Aquí van los testimonios reales de mamás mexicanas que usaron el kit en la noche del 5 de enero. Ningún testimonio inventado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 11 — GARANTIA -->
+<section style="background:#fff">
+  <div class="wrap guarantee">
+    <h2>Garantía incondicional de 7 días</h2>
+    <p style="margin:16px 0"><span class="n">1</span> Descarga y revisa todo a tu ritmo.</p>
+    <p style="margin:16px 0"><span class="n">2</span> ¿No te gustó? Dinero de vuelta, 100%.</p>
+    <p style="margin:16px 0"><span class="n">3</span> Cero burocracia, 1 mensaje. Reembolso completo, sin letras pequeñas.</p>
+  </div>
+</section>
+
+<!-- BLOCO 12 — FAQ -->
+<section>
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Sirve para más de un hijo?</summary><p>Sí. Imprime cuantas veces quieras, para todos tus hijos — cada carta y cada certificado con su nombre.</p></details>
+    <details><summary>¿Necesito impresora a color?</summary><p>No. El Kit Completo incluye la versión en blanco y negro de todas las piezas, para ahorrar tinta. En el Esencial, las piezas son a color.</p></details>
+    <details><summary>¿Llega a tiempo para el 5 de enero?</summary><p>Sí. Es digital: descargas inmediatamente después de la compra e imprimes en casa. Imprime hoy, úsalo esta noche.</p></details>
+    <details><summary>¿Y si mi hijo todavía no sabe escribir?</summary><p>El kit incluye la versión para dibujar: tu hijo dibuja sus 3 deseos, y un deseo para otra persona.</p></details>
+    <details><summary>¿Y si mi hijo ya desconfía de los Reyes?</summary><p>El kit no promete que tu hijo nunca va a descubrir la verdad — nadie puede prometer eso. Lo que promete es el ritual completo de este año: carta, respuesta y certificado, para que la noche del 5 de enero sea especial mientras él crea.</p></details>
+    <details><summary>¿Qué es la rosca de Reyes?</summary><p>El pan oval en forma de anillo, con frutas cristalizadas, que la familia parte la tarde del 6 de enero, con chocolate caliente o atole. Quien encuentra al Niño Jesús dentro debe vestir la imagen e invitar los tamales el 2 de febrero, Día de la Candelaria.</p></details>
+  </div>
+</section>
+
+<!-- BLOCO 13 — COMO RECEBE -->
+<section style="background:#fff">
+  <div class="wrap" style="text-align:center">
+    <h2>¿Cómo lo recibo?</h2>
+    <p class="lead">Compras → descargas el PDF inmediatamente → imprimes en casa, en tamaño carta → esta noche, la magia está lista. Sin esperar el correo, sin envío, sin fila.</p>
+  </div>
+</section>
+
+<!-- BLOCO 14 — CTA FINAL -->
+<section class="cta">
+  <div class="wrap">
+    <h2>Imprime hoy. Esta noche, la magia está lista.</h2>
+    <p>La noche del 5 de enero no se repite. El 6 de enero de 2027 llega una sola vez.</p>
+    <a class="btn" href="#oferta">QUIERO EL KIT PARA LA NOCHE DEL 5 DE ENERO</a>
+    <p class="small">Melchor, Gaspar y Baltasar · 6 de enero de 2027 · México</p>
+  </div>
+</section>
+
+<footer>
+  Kit digital imprimible en PDF · Tamaño carta (US Letter) · México<br>
+  Este kit es material de apoyo para el ritual familiar. No es un producto físico.
+</footer>
+
+<script>
+// Contador até a noite de 5 de janeiro de 2027 (horário do México)
+(function(){
+  var target = new Date('2027-01-05T19:00:00-06:00').getTime();
+  var el = document.getElementById('countdown');
+  function tick(){
+    var d = target - Date.now();
+    if(d <= 0){ el.textContent = '¡esta noche!'; return; }
+    var days = Math.floor(d/86400000);
+    var h = Math.floor(d%86400000/3600000);
+    el.textContent = days + ' días y ' + h + ' horas';
+  }
+  tick(); setInterval(tick, 60000);
+})();
+</script>
+</body>
+</html>
